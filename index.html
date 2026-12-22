@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Study Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Study Planner</h1>
+  <p>
+    <button id="avant">‹</button>
+    <strong id="titre"></strong>
+    <button id="apres">›</button>
+  </p>
+  <p>
+    <button id="ici">Cette semaine</button>
+    <button id="sombre">Mode sombre</button>
+    <button id="exporter">Sauvegarder mes données</button>
+    <label class="bouton">Restaurer <input type="file" id="importer" accept=".json" hidden></label>
+  </p>
+  <p id="bilan"></p>
+  <progress id="barre" max="100" value="0"></progress>
+  <div id="cases"></div>
+  <div class="case note">
+    <h2>Note de la semaine</h2>
+    <textarea id="note"></textarea>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
+
